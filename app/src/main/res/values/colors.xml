@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="electric_blue">#1976D2</color>
+    <color name="electric_blue_dark">#0D47A1</color>
+    <color name="electric_blue_light">#42A5F5</color>
+
+    <color name="lightning_yellow">#FFC107</color>
+    <color name="lightning_yellow_dark">#F57C00</color>
+    <color name="lightning_yellow_light">#FFD54F</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_surface_variant">#2C2C2C</color>
+
+    <!-- Light Theme Colors -->
+    <color name="light_background">#FAFAFA</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_surface_variant">#F5F5F5</color>
+
+    <!-- Additional Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#E53935</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="info_blue">#2196F3</color>
+
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
+

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">tugisENH</string>
+
+    <!-- Tabs -->
+    <string name="tab_calculations" translatable="false">Hesaplamalar</string>
+    <string name="tab_cable" translatable="false">Kablo</string>
+    <string name="tab_power" translatable="false">Güç</string>
+    <string name="tab_materials" translatable="false">Malzeme</string>
+
+    <!-- Descriptions -->
+    <string name="desc_cable" translatable="false">Kablo kesit ve uzunluk hesaplamaları</string>
+    <string name="desc_power" translatable="false">Güç, akım ve gerilim hesaplamaları</string>
+    <string name="desc_materials" translatable="false">Elektrik malzemeleri ve özellikleri</string>
+    <string name="desc_calculations">Çeşitli elektrik hesaplamaları yapabilirsiniz</string>
+
+    <!-- Common -->
+    <string name="btn_calculate" translatable="false">Hesapla</string>
+    <string name="btn_reset" translatable="false">Sıfırla</string>
+    <string name="btn_save" translatable="false">Kaydet</string>
+    <string name="btn_cancel" translatable="false">İptal</string>
+    <string name="btn_ok" translatable="false">Tamam</string>
+
+    <!-- Units -->
+    <string name="unit_voltage" translatable="false">Volt (V)</string>
+    <string name="unit_current" translatable="false">Amper (A)</string>
+    <string name="unit_power" translatable="false">Watt (W)</string>
+    <string name="unit_resistance" translatable="false">Ohm (Ω)</string>
+    <string name="unit_length" translatable="false">Metre (m)</string>
+    <string name="unit_area" translatable="false">mm²</string>
+
+    <!-- Messages -->
+    <string name="msg_empty_field" translatable="false">Lütfen tüm alanları doldurun</string>
+    <string name="msg_invalid_value" translatable="false">Geçersiz değer</string>
+    <string name="msg_calculation_success" translatable="false">Hesaplama başarılı</string>
+    <string name="msg_save_success" translatable="false">Kaydedildi</string>
+
+    <!-- About -->
+    <string name="about_app" translatable="false">tugisENH - Elektrik Hesaplama Programı</string>
+    <string name="about_version" translatable="false">Versiyon 1.0.0</string>
+    <string name="about_description" translatable="false">Elektrik mühendisleri ve teknisyenleri için geliştirilmiş profesyonel hesaplama uygulaması. B-PRO EDS benzeri tam özellikli elektrik tasarım ve hesaplama yazılımı.</string>
+    <string name="about_features" translatable="false">• Kablo kesit hesaplama
+• Güç hesaplamaları
+• Motor hesapları
+• Kompanzasyon hesabı
+• Gerilim düşümü
+• Kısa devre hesabı
+• Aydınlatma hesabı
+• Malzeme kataloğu</string>
+
+    <!-- Screens -->
+    <string name="screen_calculations">Elektrik Hesaplamaları</string>
+    <string name="screen_cable">Kablo Hesaplamaları</string>
+    <string name="screen_power">Güç Hesaplamaları</string>
+    <string name="screen_materials">Malzeme Listesi</string>
+
+    <!-- Menu Items -->
+    <string name="menu_calculations">Hesaplamalar</string>
+    <string name="menu_cable">Kablo</string>
+    <string name="menu_power">Güç</string>
+    <string name="menu_materials">Malzeme</string>
+    <string name="menu_settings">Ayarlar</string>
+</resources>
